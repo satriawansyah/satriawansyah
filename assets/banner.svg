@@ -1,0 +1,159 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+
+    <linearGradient id="blueGlow" x1="0" y1="0" x2="100%">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1F2937" stroke-width="1"/>
+    </pattern>
+
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="320" fill="url(#bg)"/>
+
+  <!-- Grid -->
+  <rect width="1280" height="320" fill="url(#grid)" opacity="0.25"/>
+
+  <!-- Border -->
+  <rect x="15" y="15" width="1250" height="290" rx="16"
+        stroke="url(#blueGlow)"
+        stroke-width="2"
+        opacity="0.8"/>
+
+  <!-- Logo -->
+  <circle cx="60" cy="55" r="8"
+          fill="#00D4FF"
+          filter="url(#glow)">
+    <animate attributeName="opacity"
+             values="1;0.4;1"
+             dur="2s"
+             repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Header -->
+  <text x="85"
+        y="62"
+        fill="#00D4FF"
+        font-size="22"
+        font-family="monospace"
+        font-weight="bold">
+    SYCI // TERMINAL
+  </text>
+
+  <text x="1120"
+        y="62"
+        fill="#9CA3AF"
+        font-size="18"
+        font-family="monospace">
+    v1.0
+  </text>
+
+  <!-- Boot sequence -->
+  <text x="70"
+        y="120"
+        fill="#22C55E"
+        font-size="18"
+        font-family="monospace">
+    &gt; Initializing profile...
+  </text>
+
+  <text x="70"
+        y="150"
+        fill="#22C55E"
+        font-size="18"
+        font-family="monospace">
+    &gt; Loading modules...
+  </text>
+
+  <text x="70"
+        y="180"
+        fill="#22C55E"
+        font-size="18"
+        font-family="monospace">
+    &gt; Connecting services...
+  </text>
+
+  <text x="70"
+        y="210"
+        fill="#22C55E"
+        font-size="18"
+        font-family="monospace">
+    &gt; Welcome.
+  </text>
+
+  <!-- Name -->
+  <text x="600"
+        y="135"
+        fill="#FFFFFF"
+        font-size="42"
+        font-family="monospace"
+        font-weight="bold">
+    SATRIAWAN SYAH
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600"
+        y="175"
+        fill="#00D4FF"
+        font-size="22"
+        font-family="monospace">
+    Backend Engineer • Founder @ SYCI
+  </text>
+
+  <text x="600"
+        y="205"
+        fill="#9CA3AF"
+        font-size="18"
+        font-family="monospace">
+    Building Digital Solutions
+  </text>
+
+  <!-- Status -->
+  <circle cx="605" cy="255" r="6" fill="#22C55E">
+    <animate attributeName="opacity"
+             values="1;0.3;1"
+             dur="1.5s"
+             repeatCount="indefinite"/>
+  </circle>
+
+  <text x="620"
+        y="261"
+        fill="#22C55E"
+        font-size="18"
+        font-family="monospace"
+        font-weight="bold">
+    ONLINE
+  </text>
+
+  <!-- Cursor -->
+  <text x="870"
+        y="261"
+        fill="#00D4FF"
+        font-size="20"
+        font-family="monospace">
+    _
+    <animate attributeName="opacity"
+             values="1;0;1"
+             dur="1s"
+             repeatCount="indefinite"/>
+  </text>
+
+</svg>

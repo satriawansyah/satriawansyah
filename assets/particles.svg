@@ -1,0 +1,30 @@
+<svg width="1280" height="320"
+xmlns="http://www.w3.org/2000/svg">
+
+<g fill="#00D4FF" opacity=".18">
+
+<circle cx="80" cy="60" r="2">
+<animate attributeName="opacity"
+values=".2;1;.2"
+dur="4s"
+repeatCount="indefinite"/>
+</circle>
+
+<circle cx="300" cy="210" r="1.8">
+<animate attributeName="opacity"
+values=".1;.9;.1"
+dur="5s"
+repeatCount="indefinite"/>
+</circle>
+
+<circle cx="540" cy="100" r="2"/>
+
+<circle cx="800" cy="260" r="2"/>
+
+<circle cx="1100" cy="80" r="2"/>
+
+<circle cx="1210" cy="220" r="1.5"/>
+
+</g>
+
+</svg>

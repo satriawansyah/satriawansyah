@@ -1,0 +1,22 @@
+{
+  "name": "github-profile-dashboard",
+  "version": "1.0.0",
+  "description": "Dynamic GitHub Profile Dashboard Generator",
+  "author": "Satriawan Syah",
+  "license": "MIT",
+  "private": true,
+
+  "type": "module",
+
+  "scripts": {
+    "generate": "node scripts/dashboard-generator.js",
+    "start": "node scripts/dashboard-generator.js"
+  },
+
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "fs-extra": "^11.3.0",
+    "dayjs": "^1.11.13"
+  }
+}

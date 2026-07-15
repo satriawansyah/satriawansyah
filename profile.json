@@ -1,0 +1,18 @@
+{
+  "name":"Satriawan Syah",
+  "title":"Backend Engineer",
+  "company":"SYCI",
+  "country":"Indonesia",
+  "website":"https://syci.id",
+  "email":"admin@syci.id",
+  "status":"ONLINE",
+  "projects":[
+      "syci.id",
+      "SIMRS"
+  ],
+  "focus":[
+      "Backend",
+      "Healthcare",
+      "Infrastructure"
+  ]
+}

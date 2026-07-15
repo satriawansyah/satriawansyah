@@ -1,0 +1,23 @@
+<svg
+viewBox="0 0 1440 120"
+xmlns="http://www.w3.org/2000/svg">
+
+<path
+fill="#00D4FF"
+fill-opacity=".18">
+
+<animate
+attributeName="d"
+dur="10s"
+repeatCount="indefinite"
+
+values="
+M0,40 C240,90 480,0 720,40 C960,80 1200,0 1440,40 L1440,120 L0,120 Z;
+
+M0,30 C240,10 480,90 720,30 C960,0 1200,90 1440,30 L1440,120 L0,120 Z;
+
+M0,40 C240,90 480,0 720,40 C960,80 1200,0 1440,40 L1440,120 L0,120 Z"/>
+
+</path>
+
+</svg>

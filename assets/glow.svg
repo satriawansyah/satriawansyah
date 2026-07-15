@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+
+  <defs>
+
+    <filter id="blue-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="soft-glow">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+
+    <filter id="shadow">
+      <feDropShadow
+        dx="0"
+        dy="0"
+        stdDeviation="8"
+        flood-color="#00D4FF"
+        flood-opacity=".35"/>
+    </filter>
+
+  </defs>
+
+</svg>
